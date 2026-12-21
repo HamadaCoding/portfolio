@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Mahmoud — Full-Stack Web Developer</title>
+<meta name="description" content="Ahmed Mahmoud is a full-stack web developer in Cairo building web apps with PHP, MySQL, React and TypeScript. Projects: SliceForge, Moda Store, Koshary El Amoor.">
+<meta name="theme-color" content="#0a0b10">
+<meta property="og:title" content="Ahmed Mahmoud — Full-Stack Web Developer">
+<meta property="og:description" content="Full-stack web developer in Cairo. PHP, MySQL, React, TypeScript.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b10'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%238b7bff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="mark" href="#top">Ahmed Mahmoud</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">Full-stack web developer · Cairo, Egypt</p>
+      <h1>Ahmed Mahmoud</h1>
+      <p class="lead">I build web apps end to end: PHP and MySQL on the server, React and TypeScript in the browser. Final-year programming student at WE Applied Technology School.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/HamadaCoding" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-scene" aria-hidden="true">
+      <div class="glow"></div>
+      <canvas id="scene"></canvas>
+      <div class="orb-fallback"></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a final-year programming student at WE Applied Technology School in Cairo, studying from 2024 to 2027. Alongside school I'm working through the Computers Faculty Equivalency at Logarithm Academy, which I started in 2026.</p>
+        <p>Most of my projects start from a real problem: a store that has to sell in Arabic and English, a restaurant site that has to take card payments, a sprite sheet that has to be cut into clean numbered frames. The work is usually the same three layers, database, API and interface, and it has to hold up on a phone.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Education</span><strong>WE Applied Technology School, 2024–2027</strong></li>
+        <li><span>Also studying</span><strong>Logarithm Academy, since 2026</strong></li>
+        <li><span>Languages</span><strong>Arabic (native), English (B2+)</strong></li>
+        <li><span>Result</span><strong>11/12 in the WE Stars programming qualifier</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>Projects</h2>
+    </div>
+
+    <article class="project">
+      <div class="project-main">
+        <h3>SliceForge</h3>
+        <p class="project-sub">Sprite sheet slicer and zero-padding exporter</p>
+        <p>A browser tool that turns irregular or grid-based sprite sheets into zero-padded frame sequences, with JSON coordinates ready for Unity, Godot and Unreal. The frontend is React and TypeScript, the API is Laravel.</p>
+        <ul class="chips">
+          <li>TypeScript</li><li>React</li><li>Laravel</li><li>PHP</li>
+        </ul>
+      </div>
+      <div class="project-links">
+        <a class="link-arrow" href="https://sliceforge-two.vercel.app" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a>
+        <a class="link-arrow muted" href="https://github.com/HamadaCoding/sliceforge" target="_blank" rel="noopener">Source<span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-main">
+        <h3>Moda Store</h3>
+        <p class="project-sub">Full-stack clothing e-commerce</p>
+        <p>A clothing store with a React storefront, a PHP MVC API and MySQL. Bilingual product catalogue in English and Arabic, search with suggestions, filters, cart, checkout and user accounts.</p>
+        <ul class="chips">
+          <li>React</li><li>Vite</li><li>PHP</li><li>MySQL</li>
+        </ul>
+      </div>
+      <div class="project-links">
+        <a class="link-arrow" href="https://e-commerce-store-pied-mu.vercel.app" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a>
+        <a class="link-arrow muted" href="https://github.com/HamadaCoding/E-Commerce-Store" target="_blank" rel="noopener">Source<span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-main">
+        <h3>Koshary El Amoor</h3>
+        <p class="project-sub">Restaurant website with online ordering</p>
+        <p>A restaurant site and ordering system in PHP and MySQL: menu, cart and checkout, with card payments handled through Paymob.</p>
+        <ul class="chips">
+          <li>PHP</li><li>MySQL</li><li>Paymob</li>
+        </ul>
+      </div>
+      <div class="project-links">
+        <a class="link-arrow muted" href="https://github.com/HamadaCoding/Koshary-ElAmoor" target="_blank" rel="noopener">Source<span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Frontend</h3>
+        <ul class="chips">
+          <li>HTML &amp; CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Backend</h3>
+        <ul class="chips">
+          <li>PHP</li><li>MySQL</li><li>REST APIs</li><li>Laravel</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Other</h3>
+        <ul class="chips">
+          <li>Java</li><li>Git &amp; GitHub</li><li>Paymob</li><li>Gradle</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2>Contact</h2>
+    </div>
+    <p class="contact-lead">Email is the fastest way to reach me.</p>
+    <a class="mail" href="mailto:ahmed01275856964@gmail.com">ahmed01275856964@gmail.com</a>
+    <ul class="contact-links">
+      <li><a href="tel:+201275856964">+20 127 585 6964</a></li>
+      <li><a href="https://github.com/HamadaCoding" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://modrinth.com/user/Hamada_MP4" target="_blank" rel="noopener">Modrinth</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Ahmed Mahmoud</p>
+  <p>Cairo, Egypt</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
